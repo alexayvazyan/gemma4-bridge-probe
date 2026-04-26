@@ -1,0 +1,14 @@
+loading google/gemma-4-E4B...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/2130 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 752/2130 [00:00<00:00, 1809.48it/s]Loading weights:  44%|████▍     | 933/2130 [00:00<00:00, 1381.28it/s]Loading weights:  50%|█████     | 1074/2130 [00:00<00:00, 1386.27it/s]Loading weights:  57%|█████▋    | 1217/2130 [00:00<00:00, 1391.53it/s]Loading weights:  64%|██████▎   | 1354/2130 [00:00<00:00, 1378.76it/s]Loading weights:  80%|████████  | 1706/2130 [00:01<00:00, 1944.17it/s]Loading weights: 100%|██████████| 2130/2130 [00:01<00:00, 1992.70it/s]
+loaded in 10.3s
+
+[ocr]                acc=1.000  n=64
+[bridge non-natural] acc=0.688  natural_leak=0.125  n=64
+  per qw  (correct/natural-leak/n): apple=10/2/16, tree=10/2/16, moon=12/0/16, car=12/4/16
+[reverse_colorread]  acc=1.000  n=64
+  per qw: apple=16/16, tree=16/16, moon=16/16, car=16/16
+[bridge_distractor]  acc=0.531  distractor=0.406  n=64
+  per qw  (map/distractor/n): apple=2/11/16, tree=16/0/16, moon=5/11/16, car=11/4/16
+
+saved results/google_gemma-4-E4B/baseline.json

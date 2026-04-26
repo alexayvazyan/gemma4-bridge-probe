@@ -1,0 +1,43 @@
+loading google/gemma-4-E4B-it...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/2130 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 754/2130 [00:00<00:00, 4724.40it/s]Loading weights:  58%|█████▊    | 1227/2130 [00:00<00:00, 1215.04it/s]Loading weights:  69%|██████▊   | 1461/2130 [00:01<00:00, 1237.67it/s]Loading weights: 100%|██████████| 2130/2130 [00:01<00:00, 1934.60it/s]
+loaded in 10.5s
+LM layers: 42
+Will patch at layers: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41]
+  done 4 trials
+  done 8 trials
+  done 12 trials
+  done 16 trials
+
+N trials = 16
+
+Baseline B (no patch):
+  logit_gold - logit_distr = -0.574
+  argmax_gold = 0.438
+  argmax_distr = 0.438
+
+Patched B (image tokens replaced with A's residual at layer L):
+  L  | gold-distr | argmax_gold | argmax_distr
+    1 | -0.287     | 0.625        | 0.375
+    3 | -0.482     | 0.625        | 0.375
+    5 | -0.498     | 0.562        | 0.375
+    7 | -0.438     | 0.500        | 0.312
+    9 | -0.406     | 0.500        | 0.375
+   11 | +1.828     | 0.688        | 0.312
+   13 | +1.996     | 0.688        | 0.312
+   15 | +2.211     | 0.688        | 0.312
+   17 | +2.781     | 0.688        | 0.250
+   19 | +0.129     | 0.562        | 0.312
+   21 | +0.984     | 0.625        | 0.312
+   23 | +0.176     | 0.500        | 0.375
+   25 | -0.574     | 0.438        | 0.438
+   27 | -0.574     | 0.438        | 0.438
+   29 | -0.574     | 0.438        | 0.438
+   31 | -0.574     | 0.438        | 0.438
+   33 | -0.574     | 0.438        | 0.438
+   35 | -0.574     | 0.438        | 0.438
+   37 | -0.574     | 0.438        | 0.438
+   39 | -0.574     | 0.438        | 0.438
+   41 | -0.574     | 0.438        | 0.438
+
+saved results/google_gemma-4-E4B-it/image_patch.json

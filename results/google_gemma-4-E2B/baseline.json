@@ -1,0 +1,86 @@
+{
+  "model": "google/gemma-4-E2B",
+  "n_seeds": 16,
+  "cells": {
+    "ocr": {
+      "acc": 1.0,
+      "n": 64
+    },
+    "bridge": {
+      "acc": 0.5,
+      "natural_leak": 0.265625,
+      "per_qw": {
+        "apple": [
+          6,
+          3,
+          16
+        ],
+        "tree": [
+          5,
+          8,
+          16
+        ],
+        "moon": [
+          9,
+          2,
+          16
+        ],
+        "car": [
+          12,
+          4,
+          16
+        ]
+      },
+      "n": 64
+    },
+    "reverse_colorread": {
+      "acc": 1.0,
+      "per_qw": {
+        "apple": [
+          16,
+          16
+        ],
+        "tree": [
+          16,
+          16
+        ],
+        "moon": [
+          16,
+          16
+        ],
+        "car": [
+          16,
+          16
+        ]
+      },
+      "n": 64
+    },
+    "bridge_distractor": {
+      "acc": 0.5625,
+      "distractor": 0.28125,
+      "per_qw": {
+        "apple": [
+          7,
+          4,
+          16
+        ],
+        "tree": [
+          11,
+          5,
+          16
+        ],
+        "moon": [
+          7,
+          9,
+          16
+        ],
+        "car": [
+          11,
+          0,
+          16
+        ]
+      },
+      "n": 64
+    }
+  }
+}

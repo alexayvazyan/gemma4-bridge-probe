@@ -1,0 +1,7 @@
+loading google/gemma-4-E4B...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/2130 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 754/2130 [00:00<00:00, 4814.84it/s]Loading weights:  58%|█████▊    | 1236/2130 [00:00<00:00, 1198.92it/s]Loading weights:  69%|██████▉   | 1473/2130 [00:01<00:00, 1237.61it/s]Loading weights: 100%|██████████| 2130/2130 [00:01<00:00, 1920.54it/s]
+loaded in 10.2s
+Run A (image=blue): P(red)=0.128, P(green)=0.239, P(blue)=0.447, P(orange)=0.186
+Run B (image=orange): P(red)=0.151, P(green)=0.249, P(blue)=0.319, P(orange)=0.282
+saved results/google_gemma-4-E4B/patch_single.png

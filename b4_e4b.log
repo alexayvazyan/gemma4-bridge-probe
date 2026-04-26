@@ -1,0 +1,10 @@
+loading google/gemma-4-E4B...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/2130 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 754/2130 [00:00<00:00, 4722.24it/s]Loading weights:  58%|█████▊    | 1227/2130 [00:00<00:00, 1203.77it/s]Loading weights:  69%|██████▊   | 1461/2130 [00:01<00:00, 1226.67it/s]Loading weights: 100%|██████████| 2130/2130 [00:01<00:00, 1910.34it/s]
+loaded in 10.3s
+LM layers: 42
+  done 4
+  done 8
+  done 12
+  done 16
+saved results/google_gemma-4-E4B/patch_softmax.png
